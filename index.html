@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Make your QR Code</title>
+    <link rel="stylesheet" href="style/style.css" />
+    <link rel="icon" href="image/image.png" />
+  </head>
+  <body>
+    <div class="container">
+      <h1>Make your QR Code</h1>
+      <p>Enter the text , URL or photo you want to make your QR code :</p>
+      <div class="form">
+        <input type="text" id="qrText" placeholder="Enter text or URL" />
+        <div class="uploaded_image">
+          <input type="file" id="imag" class="upload" /><img
+            src=""
+            alt=""
+            class="upload_imag"
+          />
+        </div>
+        <div class="btns">
+          <input type="reset" class="btn reset" /><button id="crea" class="btn">
+            Generate QR Code
+          </button>
+        </div>
+        <img id="qrCode" />
+      </div>
+    </div>
+    <span>notice: upload file is for photos only</span>
+    <script
+      src="https://cdnjs.cloudflare.com/ajax/libs/qrcode/1.4.4/qrcode.js"
+      integrity="sha512-oxrVyBhqnzQ0BzuM0A/6dEIk0alz0p4SpDRaWvtuUoarIc8rnL5lVniHG5Dp21MRFojcQcmKHjaskNXhSaUPPw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    ></script>
+    <script type="module" src="scripts/script.js"></script>
+  </body>
+</html>
